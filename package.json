@@ -1,0 +1,24 @@
+{
+  "name": "kinetic-headless-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A Kinetic bridge whose data source is a headless browser. Speaks the contract Kinetic's generic REST bridge adapter expects.",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "start:fixture": "BRIDGE_SOURCE=fixture node src/server.ts",
+    "check-parity": "node scripts/check-parity.ts",
+    "test": "node scripts/test-failure-modes.ts",
+    "demo": "node scripts/demo-extract.ts",
+    "demo:failure": "PORTAL_URL=file://$PWD/fixtures/state-portal/verify-search-relayout.html node scripts/demo-extract.ts",
+    "conformance": "./scripts/run-conformance.sh"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "^1.62.0"
+  }
+}

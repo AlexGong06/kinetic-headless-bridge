@@ -1,0 +1,290 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!--
+  ============================================================================
+  FIXTURE, NOT A LIVE SITE.
+
+  This file is a hand-written stand-in for the kind of page a state licensing
+  board actually serves: a server-rendered ASP results grid from roughly 2005,
+  with table-based layout, presentational <font> tags, a decoy criteria table
+  above the real grid, spacer rows inside it, and the street/city/zip mashed
+  into one cell separated by <br>.
+
+  It is deliberately NOT clean. The whole point of M2 is that the extraction
+  layer has to do real DOM work -- if the fixture were a tidy <ul> of <li>s
+  with data-* attributes, the demo would prove nothing about scraping a real
+  legacy portal.
+
+  Nothing here is fetched from the internet. There are no external stylesheets,
+  scripts, images or fonts, so the page renders identically offline and the
+  extractor never touches a third-party server. That is a deliberate
+  terms-of-service decision, not a limitation.
+
+  The record identity the Kinetic conformance suite depends on lives in the
+  detail link: detail.asp?recid=N&licnum=... . `recid` is the integer primary
+  key; the extractor parses it out of the href. Record recid=1 must exist and
+  must have a parseable city and ZIP, because GenericRestTest_JSON hardcodes
+  a retrieve of /1:$.address with fields city,zipcode.
+  ============================================================================
+-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="GENERATOR" content="Microsoft FrontPage 5.0">
+<title>Kinetica DPR - Contractor License Verification - Search Results</title>
+<style type="text/css">
+<!--
+  body        { background-color:#FFFFFF; margin:0px; font-family:Verdana,Arial,Helvetica,sans-serif; font-size:11px; color:#333333; }
+  a           { color:#003366; }
+  a:visited   { color:#553366; }
+  .hdrBar     { background-color:#003366; color:#FFFFFF; }
+  .hdrTitle   { font-family:Georgia,"Times New Roman",serif; font-size:20px; color:#FFFFFF; }
+  .navBar     { background-color:#DDE4EC; border-bottom:1px solid #8899AA; font-size:10px; }
+  .navBar a   { text-decoration:none; padding:0px 8px 0px 8px; }
+  .boxTitle   { background-color:#5A7A9A; color:#FFFFFF; font-weight:bold; font-size:11px; padding:3px 6px 3px 6px; }
+  .critTbl    { background-color:#F2F2F2; border:1px solid #CCCCCC; }
+  .critLbl    { font-weight:bold; color:#555555; font-size:10px; }
+  .rsltGrid   { border-collapse:collapse; }
+  .rsltGrid td{ border-bottom:1px solid #E0E0E0; padding:4px 6px 4px 6px; vertical-align:top; }
+  .colHdr     { background-color:#7E99B5; color:#FFFFFF; font-weight:bold; font-size:10px; white-space:nowrap; }
+  .rowA       { background-color:#FFFFFF; }
+  .rowB       { background-color:#F7F9FB; }
+  .spacerRow td { border-bottom:0px; height:2px; padding:0px; font-size:1px; }
+  .stsA       { color:#006600; font-weight:bold; }
+  .stsX       { color:#990000; font-weight:bold; }
+  .stsS       { color:#B36B00; font-weight:bold; }
+  .addr       { color:#444444; line-height:14px; }
+  .ftr        { font-size:10px; color:#666666; border-top:1px solid #CCCCCC; }
+  .disc       { font-size:9px; color:#888888; }
+-->
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<!-- #include virtual="/inc/header.inc" -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr class="hdrBar">
+    <td width="10">&nbsp;</td>
+    <td height="52">
+      <span class="hdrTitle">State of Kinetica</span><br>
+      <font color="#AEC4DA" size="1" face="Verdana">DEPARTMENT OF PROFESSIONAL REGULATION &nbsp;&#149;&nbsp; CONTRACTORS STATE LICENSE BOARD</font>
+    </td>
+    <td align="right" valign="bottom">
+      <font size="1" color="#AEC4DA">Session&nbsp;ID:&nbsp;{8F2C-11D0-A9B7}&nbsp;&nbsp;</font>
+    </td>
+    <td width="10">&nbsp;</td>
+  </tr>
+  <tr class="navBar">
+    <td>&nbsp;</td>
+    <td colspan="2" height="20">
+      <a href="/default.asp">Home</a>|<a href="/verify/">License&nbsp;Lookup</a>|<a href="/forms/">Forms&nbsp;&amp;&nbsp;Publications</a>|<a href="/complaint/new.asp">File&nbsp;a&nbsp;Complaint</a>|<a href="/contact.asp">Contact&nbsp;Us</a>
+    </td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td width="14">&nbsp;</td><td>
+
+<br>
+<font size="2" face="Georgia,serif" color="#003366"><b>Contractor License Verification</b></font>
+<br><br>
+
+<!-- ------------------------------------------------------------------
+     DECOY TABLE #1. This is the criteria echo-back, not the results.
+     It is a <table> with <tr>/<td> rows exactly like the results grid,
+     so an extractor that grabs "the first table on the page" gets this
+     instead of the data. Every real portal has one of these.
+     ------------------------------------------------------------------ -->
+<table class="critTbl" width="620" border="0" cellspacing="0" cellpadding="0">
+  <tr><td class="boxTitle" colspan="4">Search Criteria Submitted</td></tr>
+  <tr>
+    <td width="110" class="critLbl">&nbsp;License&nbsp;Type:</td><td width="200">Contractor (all classifications)</td>
+    <td width="110" class="critLbl">County:</td><td>-- ALL --</td>
+  </tr>
+  <tr>
+    <td class="critLbl">&nbsp;Business&nbsp;Name:</td><td><i>(not specified)</i></td>
+    <td class="critLbl">Status:</td><td>-- ALL --</td>
+  </tr>
+  <tr>
+    <td class="critLbl">&nbsp;License&nbsp;No:</td><td><i>(not specified)</i></td>
+    <td class="critLbl">Run&nbsp;Date:</td><td>03/14/2006 09:41:22 AM</td>
+  </tr>
+</table>
+
+<br>
+
+<table width="620" border="0" cellspacing="0" cellpadding="0">
+ <tr><td>
+  <font size="1" color="#666666">Displaying records <b>1</b> through <b>10</b> of <b>10</b> matching your criteria.
+  Click a license number for full detail, bond and workers&#146; compensation history.</font>
+ </td></tr>
+</table>
+
+<!-- ------------------------------------------------------------------
+     THE REAL GRID. Note what makes this awkward on purpose:
+       * the row that carries data is NOT marked with a class an
+         extractor could rely on -- .rowA and .rowB alternate for
+         zebra striping only, and the column-header row is inside the
+         same table
+       * <tr class="spacerRow"> rows are interleaved for vertical
+         padding, so "every other <tr>" is wrong
+       * the address cell holds street, city, state and ZIP as one
+         blob split by <br>
+       * the integer record id only exists inside the detail href
+       * a trailing total row lives in the same table as the data
+     The one stable anchor is: a data row is a <tr> that contains an
+     <a href> pointing at detail.asp. That is what the extractor keys on.
+     ------------------------------------------------------------------ -->
+<table class="rsltGrid" width="620" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td class="colHdr">License&nbsp;No.</td>
+    <td class="colHdr">Business&nbsp;Name</td>
+    <td class="colHdr">Classification</td>
+    <td class="colHdr">Status</td>
+    <td class="colHdr">Address of Record</td>
+    <td class="colHdr">Issued</td>
+    <td class="colHdr">Expires</td>
+  </tr>
+
+  <tr class="rowA">
+    <td nowrap><b><a href="detail.asp?recid=1&amp;licnum=0987654">0987654</a></b></td>
+    <td>Graham &amp; Sons Electrical, Inc.</td>
+    <td nowrap>C-10&nbsp;Electrical</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">1420 Kulas Light<br>Gwenborough, KN 92998-3874</td>
+    <td nowrap>04/12/1998</td>
+    <td nowrap>04/30/2027</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowB">
+    <td nowrap><b><a href="detail.asp?recid=2&amp;licnum=0871233">0871233</a></b></td>
+    <td>Howell Plumbing &amp; Heating LLC</td>
+    <td nowrap>C-36&nbsp;Plumbing</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">88 Victor Plains<br>Wisokyburgh, KN 90566-7771</td>
+    <td nowrap>09/01/2003</td>
+    <td nowrap>08/31/2026</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowA">
+    <td nowrap><b><a href="detail.asp?recid=3&amp;licnum=0764519">0764519</a></b></td>
+    <td>Bauch Roofing Co.</td>
+    <td nowrap>C-39&nbsp;Roofing</td>
+    <td nowrap><font size="1"><span class="stsX">EXPIRED</span></font></td>
+    <td class="addr">9 Douglas Extension<br>McKenziehaven, KN 59590-4157</td>
+    <td nowrap>06/17/1991</td>
+    <td nowrap>06/30/2019</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowB">
+    <td nowrap><b><a href="detail.asp?recid=4&amp;licnum=0655280">0655280</a></b></td>
+    <td>Lebsack General Contracting</td>
+    <td nowrap>B&nbsp;General&nbsp;Building</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">517 Hoeger Mall<br>South Elvis, KN 53919-4257</td>
+    <td nowrap>02/28/2011</td>
+    <td nowrap>02/29/2028</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowA">
+    <td nowrap><b><a href="detail.asp?recid=5&amp;licnum=0540117">0540117</a></b></td>
+    <td>Dietrich Landscape &amp; Irrigation</td>
+    <td nowrap>C-27&nbsp;Landscaping</td>
+    <td nowrap><font size="1"><span class="stsS">SUSPENDED</span></font></td>
+    <td class="addr">2 Skiles Walks<br>Roscoeview, KN 33263</td>
+    <td nowrap>11/05/2007</td>
+    <td nowrap>11/30/2025</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowB">
+    <td nowrap><b><a href="detail.asp?recid=6&amp;licnum=0498022">0498022</a></b></td>
+    <td>Runolfsdottir Concrete Works</td>
+    <td nowrap>C-8&nbsp;Concrete</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">731 Norberto Crossing<br>South Christy, KN 23505-1337</td>
+    <td nowrap>07/19/2016</td>
+    <td nowrap>07/31/2027</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowA">
+    <td nowrap><b><a href="detail.asp?recid=7&amp;licnum=0433901">0433901</a></b></td>
+    <td>Reichert Sheet Metal Corp.</td>
+    <td nowrap>C-43&nbsp;Sheet&nbsp;Metal</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">3 Rex Trail<br>Howemouth, KN 58804-1099</td>
+    <td nowrap>01/08/1985</td>
+    <td nowrap>01/31/2026</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowB">
+    <td nowrap><b><a href="detail.asp?recid=8&amp;licnum=0388744">0388744</a></b></td>
+    <td>Rohan HVAC Services</td>
+    <td nowrap>C-20&nbsp;HVAC</td>
+    <td nowrap><font size="1"><span class="stsX">REVOKED</span></font></td>
+    <td class="addr">81 Ellsworth Summit<br>Aliyaview, KN 45169</td>
+    <td nowrap>10/22/1999</td>
+    <td nowrap>10/31/2014</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowA">
+    <td nowrap><b><a href="detail.asp?recid=9&amp;licnum=0301256">0301256</a></b></td>
+    <td>Keebler Painting &amp; Decorating</td>
+    <td nowrap>C-33&nbsp;Painting</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">283 Kulas Light<br>Bartholomebury, KN 76495-3109</td>
+    <td nowrap>03/16/2020</td>
+    <td nowrap>03/31/2026</td>
+  </tr>
+  <tr class="spacerRow"><td colspan="7"></td></tr>
+
+  <tr class="rowB">
+    <td nowrap><b><a href="detail.asp?recid=10&amp;licnum=0250908">0250908</a></b></td>
+    <td>Bernhard Fire Protection LLC</td>
+    <td nowrap>C-16&nbsp;Fire&nbsp;Protection</td>
+    <td nowrap><font size="1"><span class="stsA">ACTIVE</span></font></td>
+    <td class="addr">1 Hilll Ridge<br>Lebsackbury, KN 31428-2261</td>
+    <td nowrap>05/03/1994</td>
+    <td nowrap>05/31/2027</td>
+  </tr>
+
+  <tr>
+    <td colspan="7" align="right"><font size="1" color="#666666"><i>Total records returned:&nbsp;10</i></font></td>
+  </tr>
+</table>
+
+<br>
+
+<table width="620" border="0" cellspacing="0" cellpadding="4" class="ftr">
+ <tr>
+  <td>
+   <font class="disc">
+   Information provided by this system is derived from the Board&#146;s licensing database and is
+   updated nightly. Status shown reflects the record as of the run date above and is not a
+   certification of good standing. Bond and workers&#146; compensation coverage should be verified
+   independently before entering into a contract. Questions regarding a license record may be
+   directed to the Board&#146;s Licensing Information Center, Monday through Friday, 8:00 AM to
+   5:00 PM.
+   </font>
+   <br><br>
+   <font class="disc">
+   &copy; 2006 State of Kinetica, Department of Professional Regulation. This site is best viewed
+   at 1024x768 with Microsoft Internet Explorer 6.0 or Netscape 7.0 or higher.
+   </font>
+  </td>
+ </tr>
+</table>
+
+<br>
+
+</td><td width="14">&nbsp;</td></tr></table>
+
+</body>
+</html>

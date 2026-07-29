@@ -1,0 +1,86 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!--
+  ============================================================================
+  FIXTURE: RATE_LIMITED, signalled as a PAGE.
+
+  Two things can mean "you are going too fast", and only one of them is an HTTP
+  status. A modern service returns 429 and the classifier reads it off the
+  response. A portal of this vintage returns 200 with an interstitial, because
+  the throttle lives in the application rather than in front of it -- and the
+  extractor is then the only thing that can tell the difference between this and
+  a page whose layout changed.
+
+  Loading this over file:// means there is no HTTP status at all, which is
+  exactly the harder case: classification here rests entirely on the page text.
+  The 429 path is a one-line branch on response.status(); this is the branch that
+  needed writing.
+
+  Why this must not be reported as LAYOUT_CHANGED: the remediations have nothing
+  in common. LAYOUT_CHANGED sends an engineer to the extractor. RATE_LIMITED
+  means back off, add a delay, or ask the site owner for an allowance -- and
+  hammering a portal that has just asked you to stop is how a scraper earns a
+  permanent block for everyone behind the same address.
+
+  Expected outcome: 429, mode RATE_LIMITED. The status is passed through
+  unchanged so that anything in front of this service can honour it too.
+  ============================================================================
+-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Kinetica DPR - Request Limit Reached</title>
+<style type="text/css">
+<!--
+  body      { background-color:#FFFFFF; margin:0px; font-family:Verdana,Arial,Helvetica,sans-serif; font-size:11px; color:#333333; }
+  .hdrBar   { background-color:#003366; color:#FFFFFF; }
+  .hdrTitle { font-family:Georgia,"Times New Roman",serif; font-size:20px; color:#FFFFFF; }
+  .warnBox  { border:2px solid #B36B00; background-color:#FFF8E8; padding:12px; width:600px; }
+  .warnHdr  { color:#8A5300; font-size:14px; font-weight:bold; }
+-->
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr class="hdrBar">
+    <td width="10">&nbsp;</td>
+    <td height="52">
+      <span class="hdrTitle">State of Kinetica</span><br>
+      <font color="#AEC4DA" size="1" face="Verdana">DEPARTMENT OF PROFESSIONAL REGULATION &nbsp;&#149;&nbsp; CONTRACTORS STATE LICENSE BOARD</font>
+    </td>
+    <td width="10">&nbsp;</td>
+  </tr>
+</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td width="14">&nbsp;</td><td>
+
+<br>
+
+<div class="warnBox">
+  <span class="warnHdr">Too many requests</span>
+  <br><br>
+  <font size="2">
+  You have exceeded the maximum number of searches permitted from a single address
+  within a 60&nbsp;minute period. Please try again in a few minutes.
+  </font>
+  <br><br>
+  <font size="1" color="#666666">
+  Excessive or programmatic querying of this system may result in your address being
+  restricted. Agencies and title companies requiring volume access should contact the
+  Board&#146;s Licensing Information Center to request a bulk data agreement.
+  <br><br>
+  Reference: RL-4429 &nbsp;|&nbsp; Session ID: {8F2C-11D0-A9B7}
+  </font>
+</div>
+
+<br>
+
+<font size="1"><a href="/verify/">Return to License Lookup</a></font>
+
+<br><br>
+
+</td><td width="14">&nbsp;</td></tr></table>
+
+</body>
+</html>

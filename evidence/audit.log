@@ -1,0 +1,15 @@
+{"ts":"2026-07-29T22:39:32.185Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":682,"records":10,"origin":"browser","sourceMs":681}
+{"ts":"2026-07-29T22:39:32.209Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":0,"records":10,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:32.229Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":0,"records":10,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:32.247Z","principal":null,"method":"GET","path":"/licenses","query":"","status":401,"durationMs":0,"records":null}
+{"ts":"2026-07-29T22:39:41.970Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":136,"records":10,"origin":"browser","sourceMs":136}
+{"ts":"2026-07-29T22:39:42.086Z","principal":"kinetic","method":"GET","path":"/","query":"","status":404,"durationMs":0,"records":0}
+{"ts":"2026-07-29T22:39:42.096Z","principal":"kinetic","method":"GET","path":"/licenses/1","query":"","status":200,"durationMs":0,"records":1,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.132Z","principal":"kinetic","method":"GET","path":"/licenses/1","query":"","status":200,"durationMs":1,"records":1,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.142Z","principal":"kinetic","method":"GET","path":"/licenses","query":"?id=none","status":200,"durationMs":1,"records":0,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.149Z","principal":"kinetic","method":"GET","path":"/licenses/1","query":"","status":200,"durationMs":0,"records":1,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.159Z","principal":"kinetic","method":"GET","path":"/licenses","query":"?id=none","status":200,"durationMs":0,"records":0,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.166Z","principal":"kinetic","method":"GET","path":"/licenses/1","query":"","status":200,"durationMs":0,"records":1,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.174Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":0,"records":10,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.181Z","principal":"kinetic","method":"GET","path":"/licenses","query":"?id=none","status":200,"durationMs":0,"records":0,"origin":"browser-cache","sourceMs":0}
+{"ts":"2026-07-29T22:39:42.190Z","principal":"kinetic","method":"GET","path":"/licenses","query":"","status":200,"durationMs":0,"records":10,"origin":"browser-cache","sourceMs":0}

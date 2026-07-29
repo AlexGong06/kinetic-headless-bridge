@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  FIXTURE: LAYOUT_CHANGED.
+
+  The portal got a redesign. Same data, same records, same URL -- and every
+  anchor the extractor depends on is gone:
+
+    * <table> markup replaced with divs and a card list
+    * detail links now point at /license/detail/1, not detail.asp?recid=1,
+      so the primary key is no longer where we parse it from
+    * no column headers anywhere, so there is no results grid to find
+    * the address is split into separate elements instead of one <br>-joined cell
+
+  This is what actually happens to scrapers, and it is the single most important
+  fixture in the repo. The page is INTACT. It loads in 40ms, returns HTTP 200,
+  and a human looking at it sees ten perfectly good licences. Every naive
+  extractor returns zero rows here, and every extractor that treats zero rows as
+  "no matches" reports success. That is the silent failure, in one file.
+
+  Note what this page deliberately does NOT contain: any of the phrases that
+  would let the classifier call it legitimately empty. There is no "no records
+  found", no "0 of 0", no results grid with an empty body. Absence of rows plus
+  absence of evidence of emptiness is exactly the condition that must be named
+  LAYOUT_CHANGED and must fail loudly.
+
+  Expected outcome: 502, mode LAYOUT_CHANGED, selector a[href*="detail.asp?recid="].
+  ============================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>License Search | Kinetica Department of Professional Regulation</title>
+<style>
+  :root { --ink:#1c2530; --line:#e3e8ee; --brand:#1a4f8a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); }
+  header { background:var(--brand); color:#fff; padding:18px 24px; }
+  header h1 { margin:0; font-size:19px; font-weight:600; }
+  main { max-width:860px; margin:0 auto; padding:24px; }
+  .summary { color:#5b6773; font-size:14px; margin-bottom:18px; }
+  .card { border:1px solid var(--line); border-radius:8px; padding:16px; margin-bottom:12px; }
+  .card__head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .card__name { font-weight:600; font-size:16px; }
+  .card__num a { color:var(--brand); text-decoration:none; font-variant-numeric:tabular-nums; }
+  .badge { font-size:12px; font-weight:600; padding:2px 8px; border-radius:99px; }
+  .badge--active { background:#e6f4ea; color:#137333; }
+  .badge--expired { background:#fce8e6; color:#a50e0e; }
+  .badge--suspended { background:#fef7e0; color:#8a5300; }
+  .badge--revoked { background:#fce8e6; color:#a50e0e; }
+  .meta { display:flex; flex-wrap:wrap; gap:6px 20px; margin-top:8px; color:#5b6773; font-size:13px; }
+  .addr__street, .addr__locality { display:block; }
+  footer { border-top:1px solid var(--line); margin-top:28px; padding:18px 24px; color:#7a848f; font-size:12px; }
+</style>
+</head>
+<body>
+
+<header><h1>Kinetica DPR &mdash; License Search</h1></header>
+
+<main>
+  <p class="summary">Showing 10 licenses for <strong>Contractor</strong> in <strong>all counties</strong>.</p>
+
+  <article class="card">
+    <div class="card__head">
+      <span class="card__name">Graham &amp; Sons Electrical, Inc.</span>
+      <span class="badge badge--active">Active</span>
+    </div>
+    <div class="card__num"><a href="/license/detail/1">License 0987654</a> &middot; C-10 Electrical</div>
+    <div class="meta">
+      <span class="addr"><span class="addr__street">1420 Kulas Light</span><span class="addr__locality">Gwenborough, KN 92998-3874</span></span>
+      <span>Issued 04/12/1998</span><span>Renews 04/30/2027</span>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card__head">
+      <span class="card__name">Howell Plumbing &amp; Heating LLC</span>
+      <span class="badge badge--active">Active</span>
+    </div>
+    <div class="card__num"><a href="/license/detail/2">License 0871233</a> &middot; C-36 Plumbing</div>
+    <div class="meta">
+      <span class="addr"><span class="addr__street">88 Victor Plains</span><span class="addr__locality">Wisokyburgh, KN 90566-7771</span></span>
+      <span>Issued 09/01/2003</span><span>Renews 08/31/2026</span>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card__head">
+      <span class="card__name">Bauch Roofing Co.</span>
+      <span class="badge badge--expired">Expired</span>
+    </div>
+    <div class="card__num"><a href="/license/detail/3">License 0764519</a> &middot; C-39 Roofing</div>
+    <div class="meta">
+      <span class="addr"><span class="addr__street">9 Douglas Extension</span><span class="addr__locality">McKenziehaven, KN 59590-4157</span></span>
+      <span>Issued 06/17/1991</span><span>Renews 06/30/2019</span>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card__head">
+      <span class="card__name">Dietrich Landscape &amp; Irrigation</span>
+      <span class="badge badge--suspended">Suspended</span>
+    </div>
+    <div class="card__num"><a href="/license/detail/5">License 0540117</a> &middot; C-27 Landscaping</div>
+    <div class="meta">
+      <span class="addr"><span class="addr__street">2 Skiles Walks</span><span class="addr__locality">Roscoeview, KN 33263</span></span>
+      <span>Issued 11/05/2007</span><span>Renews 11/30/2025</span>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card__head">
+      <span class="card__name">Rohan HVAC Services</span>
+      <span class="badge badge--revoked">Revoked</span>
+    </div>
+    <div class="card__num"><a href="/license/detail/8">License 0388744</a> &middot; C-20 HVAC</div>
+    <div class="meta">
+      <span class="addr"><span class="addr__street">81 Ellsworth Summit</span><span class="addr__locality">Aliyaview, KN 45169</span></span>
+      <span>Issued 10/22/1999</span><span>Renews 10/31/2014</span>
+    </div>
+  </article>
+</main>
+
+<footer>
+  Data is derived from the Board&rsquo;s licensing database and refreshed nightly. Bond and
+  workers&rsquo; compensation coverage should be confirmed independently.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!--
+  ============================================================================
+  FIXTURE: NO_RESULTS, proved STRUCTURALLY.
+
+  Same portal, same query, zero matches. This is the shape where the grid
+  renders its column headers and simply has no data rows under them, and where
+  the page never prints the words "no records found" -- it just says "0 of 0" in
+  a summary line an extractor has no business parsing.
+
+  This is the harder half of the empty-vs-broken problem and the reason
+  portal-extractor.ts looks for a header row by column NAME. The only thing
+  distinguishing this page from a redesign that broke our selector is that the
+  results grid is demonstrably present and demonstrably empty. Take the header
+  row away and the correct classification flips to LAYOUT_CHANGED -- which is
+  what verify-search-relayout.html is for.
+
+  The decoy criteria table above the grid is retained deliberately. A region
+  detector loose enough to mistake it for the results grid would find "zero rows"
+  inside it and report every broken page as legitimately empty -- turning
+  LAYOUT_CHANGED into a silent 200 [], which is the precise failure this whole
+  milestone argues against. If someone loosens that heuristic, this fixture stops
+  being the thing that catches them; verify-search-relayout.html is.
+
+  Expected outcome: 200, [] -- an empty result is an answer, not an error.
+  ============================================================================
+-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Kinetica DPR - Contractor License Verification - Search Results</title>
+<style type="text/css">
+<!--
+  body        { background-color:#FFFFFF; margin:0px; font-family:Verdana,Arial,Helvetica,sans-serif; font-size:11px; color:#333333; }
+  .hdrBar     { background-color:#003366; color:#FFFFFF; }
+  .hdrTitle   { font-family:Georgia,"Times New Roman",serif; font-size:20px; color:#FFFFFF; }
+  .boxTitle   { background-color:#5A7A9A; color:#FFFFFF; font-weight:bold; font-size:11px; padding:3px 6px 3px 6px; }
+  .critTbl    { background-color:#F2F2F2; border:1px solid #CCCCCC; }
+  .critLbl    { font-weight:bold; color:#555555; font-size:10px; }
+  .rsltGrid   { border-collapse:collapse; }
+  .rsltGrid td{ border-bottom:1px solid #E0E0E0; padding:4px 6px 4px 6px; vertical-align:top; }
+  .colHdr     { background-color:#7E99B5; color:#FFFFFF; font-weight:bold; font-size:10px; white-space:nowrap; }
+  .ftr        { font-size:10px; color:#666666; border-top:1px solid #CCCCCC; }
+-->
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr class="hdrBar">
+    <td width="10">&nbsp;</td>
+    <td height="52">
+      <span class="hdrTitle">State of Kinetica</span><br>
+      <font color="#AEC4DA" size="1" face="Verdana">DEPARTMENT OF PROFESSIONAL REGULATION &nbsp;&#149;&nbsp; CONTRACTORS STATE LICENSE BOARD</font>
+    </td>
+    <td width="10">&nbsp;</td>
+  </tr>
+</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td width="14">&nbsp;</td><td>
+
+<br>
+<font size="2" face="Georgia,serif" color="#003366"><b>Contractor License Verification</b></font>
+<br><br>
+
+<!-- The same decoy criteria echo-back as the populated fixture. -->
+<table class="critTbl" width="620" border="0" cellspacing="0" cellpadding="0">
+  <tr><td class="boxTitle" colspan="4">Search Criteria Submitted</td></tr>
+  <tr>
+    <td width="110" class="critLbl">&nbsp;License&nbsp;Type:</td><td width="200">Contractor (all classifications)</td>
+    <td width="110" class="critLbl">County:</td><td>-- ALL --</td>
+  </tr>
+  <tr>
+    <td class="critLbl">&nbsp;Business&nbsp;Name:</td><td><i>ZZQX Holdings</i></td>
+    <td class="critLbl">Status:</td><td>-- ALL --</td>
+  </tr>
+  <tr>
+    <td class="critLbl">&nbsp;License&nbsp;No:</td><td><i>(not specified)</i></td>
+    <td class="critLbl">Run&nbsp;Date:</td><td>03/14/2006 09:44:07 AM</td>
+  </tr>
+</table>
+
+<br>
+
+<table width="620" border="0" cellspacing="0" cellpadding="0">
+ <tr><td>
+  <font size="1" color="#666666">Displaying records <b>0</b> through <b>0</b> of <b>0</b> matching your criteria.</font>
+ </td></tr>
+</table>
+
+<!-- The grid renders. Its header row is intact. It has no data rows. That
+     combination is the positive evidence of emptiness. -->
+<table class="rsltGrid" width="620" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td class="colHdr">License&nbsp;No.</td>
+    <td class="colHdr">Business&nbsp;Name</td>
+    <td class="colHdr">Classification</td>
+    <td class="colHdr">Status</td>
+    <td class="colHdr">Address of Record</td>
+    <td class="colHdr">Issued</td>
+    <td class="colHdr">Expires</td>
+  </tr>
+  <tr>
+    <td colspan="7" align="right"><font size="1" color="#666666"><i>Total records returned:&nbsp;0</i></font></td>
+  </tr>
+</table>
+
+<br>
+
+<table width="620" border="0" cellspacing="0" cellpadding="4" class="ftr">
+ <tr><td><font size="1" color="#888888">
+   Information provided by this system is derived from the Board&#146;s licensing database and is
+   updated nightly. Questions regarding a license record may be directed to the Board&#146;s
+   Licensing Information Center, Monday through Friday, 8:00 AM to 5:00 PM.
+ </font></td></tr>
+</table>
+
+<br>
+
+</td><td width="14">&nbsp;</td></tr></table>
+
+</body>
+</html>
