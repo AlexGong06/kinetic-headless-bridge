@@ -15,7 +15,8 @@
     "test": "node scripts/test-failure-modes.ts",
     "demo": "node scripts/demo-extract.ts",
     "demo:failure": "PORTAL_URL=file://$PWD/fixtures/state-portal/verify-search-relayout.html node scripts/demo-extract.ts",
-    "conformance": "./scripts/run-conformance.sh"
+    "conformance": "./scripts/run-conformance.sh",
+    "demo:conformance": "HEADLESS=false SLOW_MO=150 ./scripts/run-conformance.sh"
   },
   "license": "MIT",
   "devDependencies": {

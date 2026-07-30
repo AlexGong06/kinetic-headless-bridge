@@ -259,6 +259,34 @@ request path, not a demo-shaped imitation of it.
    1297ms  extracted 10 records  origin=browser
 ```
 
+### Watch the *whole* loop
+
+`npm run demo` shows the bottom half only. It calls `getLicenseSnapshot()` directly, so nothing above
+this service is involved — no adapter, no HTTP, no Kinetic. Useful for watching extraction, but it
+does not demonstrate the claim.
+
+The claim is that **Kinetic's adapter asks and a browser answers.** To watch that end to end:
+
+```bash
+npm run demo:conformance
+```
+
+That is `run-conformance.sh` with `HEADLESS=false SLOW_MO=150`. Kinetic's unmodified JUnit suite runs
+inside Docker, drives their unmodified bridge adapter over HTTP to this service, and **a visible
+Chromium window opens and reads the portal while the tests execute.** The verdict at the end is the
+same `tests=16 failures=0 errors=0`.
+
+Every arrow in the [How it works](#how-it-works) diagram is exercised, and you can see the one that
+matters happen on screen.
+
+Two things worth noticing while you watch:
+
+- **Two browser launches, not twelve.** Eleven of the thirteen requests are served from the
+  memoization described in finding #3. The window opens, closes, and opens once more — that gap is
+  the cache doing its job.
+- **The `404 /` request never launches a browser at all.** `test_invalidStructure` is routed and
+  rejected before the data source is touched, so an unknown structure costs nothing.
+
 The failure path prints the mode, correlation ID, status, selector and the diagnostics record —
 never a stack trace. A stack trace answers "where in our code did this surface", which is the wrong
 question in front of an audience and usually the wrong one in production.

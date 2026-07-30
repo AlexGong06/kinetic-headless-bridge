@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.kineticdata.bridgehub.adapter.generic.rest.GenericRestTest_JSON
 -------------------------------------------------------------------------------
-Tests run: 16, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 1.505 sec
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 2.621 sec

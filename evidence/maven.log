@@ -4,24 +4,24 @@
 [INFO] Building kinetic-bridgehub-adapter-generic-rest 1.0.2
 [INFO] --------------------------------[ jar ]---------------------------------
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.pom
-Progress (1): 3.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.pom (3.9 kB at 6.2 kB/s)
+Progress (1): 3.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.pom (3.9 kB at 6.4 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/22/maven-plugins-22.pom
-Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 13 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/22/maven-plugins-22.pom (13 kB at 214 kB/s)
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 13 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/22/maven-plugins-22.pom (13 kB at 108 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.jar
-Progress (1): 2.3/25 kBProgress (1): 5.0/25 kBProgress (1): 7.7/25 kBProgress (1): 10/25 kB Progress (1): 13/25 kBProgress (1): 16/25 kBProgress (1): 19/25 kBProgress (1): 21/25 kBProgress (1): 24/25 kBProgress (1): 25 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.jar (25 kB at 379 kB/s)
+Progress (1): 2.3/25 kBProgress (1): 5.0/25 kBProgress (1): 7.7/25 kBProgress (1): 10/25 kB Progress (1): 13/25 kBProgress (1): 15/25 kBProgress (1): 18/25 kBProgress (1): 21/25 kBProgress (1): 24/25 kBProgress (1): 25 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/2.5/maven-clean-plugin-2.5.jar (25 kB at 418 kB/s)
 [INFO] 
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ kinetic-bridgehub-adapter-generic-rest ---
 Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.pom
-Progress (1): 4.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.pom (4.1 kB at 95 kB/s)
+Progress (1): 4.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.pom (4.1 kB at 71 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.jar
-Progress (1): 2.3/226 kBProgress (1): 5.0/226 kBProgress (1): 7.7/226 kBProgress (1): 10/226 kB Progress (1): 15/226 kBProgress (1): 19/226 kBProgress (1): 23/226 kBProgress (1): 27/226 kBProgress (1): 31/226 kBProgress (1): 35/226 kBProgress (1): 39/226 kBProgress (1): 43/226 kBProgress (1): 47/226 kBProgress (1): 49/226 kBProgress (1): 54/226 kBProgress (1): 58/226 kBProgress (1): 61/226 kBProgress (1): 65/226 kBProgress (1): 69/226 kBProgress (1): 73/226 kBProgress (1): 77/226 kBProgress (1): 81/226 kBProgress (1): 85/226 kBProgress (1): 89/226 kBProgress (1): 93/226 kBProgress (1): 97/226 kBProgress (1): 101/226 kBProgress (1): 106/226 kBProgress (1): 110/226 kBProgress (1): 114/226 kBProgress (1): 118/226 kBProgress (1): 122/226 kBProgress (1): 126/226 kBProgress (1): 130/226 kBProgress (1): 134/226 kBProgress (1): 138/226 kBProgress (1): 142/226 kBProgress (1): 147/226 kBProgress (1): 151/226 kBProgress (1): 155/226 kBProgress (1): 159/226 kBProgress (1): 163/226 kBProgress (1): 167/226 kBProgress (1): 171/226 kBProgress (1): 175/226 kBProgress (1): 179/226 kBProgress (1): 183/226 kBProgress (1): 187/226 kBProgress (1): 192/226 kBProgress (1): 196/226 kBProgress (1): 200/226 kBProgress (1): 204/226 kBProgress (1): 208/226 kBProgress (1): 212/226 kBProgress (1): 216/226 kBProgress (1): 220/226 kBProgress (1): 224/226 kBProgress (1): 226 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.jar (226 kB at 2.4 MB/s)
+Progress (1): 2.3/226 kBProgress (1): 5.0/226 kBProgress (1): 7.7/226 kBProgress (1): 10/226 kB Progress (1): 15/226 kBProgress (1): 19/226 kBProgress (1): 23/226 kBProgress (1): 27/226 kBProgress (1): 31/226 kBProgress (1): 35/226 kBProgress (1): 39/226 kBProgress (1): 43/226 kBProgress (1): 47/226 kBProgress (1): 49/226 kBProgress (1): 54/226 kBProgress (1): 58/226 kBProgress (1): 62/226 kBProgress (1): 66/226 kBProgress (1): 70/226 kBProgress (1): 74/226 kBProgress (1): 78/226 kBProgress (1): 82/226 kBProgress (1): 86/226 kBProgress (1): 90/226 kBProgress (1): 94/226 kBProgress (1): 99/226 kBProgress (1): 103/226 kBProgress (1): 107/226 kBProgress (1): 111/226 kBProgress (1): 115/226 kBProgress (1): 117/226 kBProgress (1): 121/226 kBProgress (1): 125/226 kBProgress (1): 129/226 kBProgress (1): 133/226 kBProgress (1): 138/226 kBProgress (1): 142/226 kBProgress (1): 146/226 kBProgress (1): 150/226 kBProgress (1): 154/226 kBProgress (1): 158/226 kBProgress (1): 162/226 kBProgress (1): 166/226 kBProgress (1): 170/226 kBProgress (1): 174/226 kBProgress (1): 179/226 kBProgress (1): 183/226 kBProgress (1): 187/226 kBProgress (1): 191/226 kBProgress (1): 195/226 kBProgress (1): 199/226 kBProgress (1): 203/226 kBProgress (1): 207/226 kBProgress (1): 211/226 kBProgress (1): 215/226 kBProgress (1): 219/226 kBProgress (1): 224/226 kBProgress (1): 226 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0/plexus-utils-3.0.jar (226 kB at 2.4 MB/s)
 [INFO] Deleting /project/target
 [INFO] 
 [INFO] --- buildnumber-maven-plugin:1.3:create (default) @ kinetic-bridgehub-adapter-generic-rest ---
 [INFO] ShortRevision tag detected. The value is '7'.
 [INFO] Executing: /bin/sh -c cd /project && git rev-parse --verify --short=7 HEAD
 [INFO] Working directory: /project
-[INFO] Storing buildNumber: null at timestamp: 1785364777114
+[INFO] Storing buildNumber: null at timestamp: 1785372228124
 [WARNING] Cannot get the branch information from the git repository: 
 Detecting the current branch failed: fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
@@ -32,7 +32,7 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 [INFO] Storing buildScmBranch: UNKNOWN_BRANCH
 [INFO] 
 [INFO] --- buildnumber-maven-plugin:1.3:create (generate-timestamp) @ kinetic-bridgehub-adapter-generic-rest ---
-[INFO] Storing buildNumber: 2026-07-29 22:39:37 +0000 at timestamp: 1785364777245
+[INFO] Storing buildNumber: 2026-07-30 00:43:48 +0000 at timestamp: 1785372228212
 [WARNING] Cannot get the branch information from the git repository: 
 Detecting the current branch failed: fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
@@ -65,94 +65,94 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 [INFO] Surefire report directory: /project/target/surefire-reports
 [INFO] Using configured provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.pom
-Progress (1): 4.1 kBProgress (1): 4.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.pom (4.2 kB at 35 kB/s)
+Progress (1): 4.1 kBProgress (1): 4.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.pom (4.2 kB at 51 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.11/surefire-providers-2.11.pom
-Progress (1): 2.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.11/surefire-providers-2.11.pom (2.3 kB at 40 kB/s)
+Progress (1): 2.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/2.11/surefire-providers-2.11.pom (2.3 kB at 43 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.pom
-Progress (1): 2.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.pom (2.3 kB at 63 kB/s)
+Progress (1): 2.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.pom (2.3 kB at 39 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.pom
-Progress (1): 2.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.pom (2.0 kB at 43 kB/s)
+Progress (1): 2.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.pom (2.0 kB at 37 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.pom
-Progress (1): 1.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.pom (1.6 kB at 39 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.jar
+Progress (1): 1.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.pom (1.6 kB at 31 kB/s)
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.jar
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.jar
 Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.jar
-Progress (1): 4.1/46 kBProgress (1): 7.7/46 kBProgress (1): 12/46 kB Progress (1): 15/46 kBProgress (1): 20/46 kBProgress (1): 24/46 kBProgress (1): 28/46 kBProgress (1): 32/46 kBProgress (1): 36/46 kBProgress (1): 40/46 kBProgress (1): 44/46 kBProgress (1): 46 kB   Progress (2): 46 kB | 2.3/24 kBProgress (2): 46 kB | 5.0/24 kBProgress (2): 46 kB | 7.7/24 kBProgress (2): 46 kB | 10/24 kB Progress (2): 46 kB | 13/24 kBProgress (2): 46 kB | 16/24 kBProgress (2): 46 kB | 19/24 kBProgress (2): 46 kB | 21/24 kBProgress (2): 46 kB | 24 kB                              Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.jar (46 kB at 938 kB/s)
-Progress (2): 24 kB | 2.3/14 kBProgress (2): 24 kB | 5.0/14 kBProgress (2): 24 kB | 7.7/14 kBProgress (2): 24 kB | 10/14 kB Progress (2): 24 kB | 13/14 kBProgress (2): 24 kB | 14 kB   Progress (3): 24 kB | 14 kB | 2.3/12 kBProgress (3): 24 kB | 14 kB | 5.0/12 kB                                       Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.jar (24 kB at 309 kB/s)
-Progress (2): 14 kB | 7.7/12 kBProgress (2): 14 kB | 10/12 kB Progress (2): 14 kB | 12 kB                              Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.jar (12 kB at 112 kB/s)
-Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.jar (14 kB at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.jar
+Progress (1): 4.1/14 kBProgress (1): 7.7/14 kBProgress (1): 12/14 kB Progress (1): 14 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/2.11/common-junit4-2.11.jar (14 kB at 204 kB/s)
+Progress (1): 2.3/24 kBProgress (1): 5.0/24 kBProgress (1): 7.7/24 kBProgress (1): 10/24 kB Progress (2): 10/24 kB | 2.3/46 kBProgress (2): 13/24 kB | 2.3/46 kBProgress (2): 13/24 kB | 5.0/46 kBProgress (2): 16/24 kB | 5.0/46 kBProgress (2): 16/24 kB | 7.7/46 kBProgress (2): 16/24 kB | 10/46 kB Progress (2): 16/24 kB | 13/46 kBProgress (2): 19/24 kB | 13/46 kBProgress (2): 21/24 kB | 13/46 kBProgress (2): 21/24 kB | 16/46 kBProgress (2): 24 kB | 16/46 kB   Progress (2): 24 kB | 19/46 kBProgress (2): 24 kB | 21/46 kBProgress (2): 24 kB | 24/46 kBProgress (2): 24 kB | 27/46 kBProgress (2): 24 kB | 30/46 kBProgress (2): 24 kB | 33/46 kBProgress (3): 24 kB | 33/46 kB | 2.3/12 kBProgress (3): 24 kB | 33/46 kB | 5.0/12 kBProgress (3): 24 kB | 33/46 kB | 7.7/12 kBProgress (3): 24 kB | 33/46 kB | 10/12 kB Progress (3): 24 kB | 33/46 kB | 12 kB   Progress (3): 24 kB | 36/46 kB | 12 kBProgress (3): 24 kB | 38/46 kB | 12 kBProgress (3): 24 kB | 41/46 kB | 12 kBProgress (3): 24 kB | 44/46 kB | 12 kBProgress (3): 24 kB | 46 kB | 12 kB                                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit48/2.11/common-junit48-2.11.jar (24 kB at 224 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/2.11/common-junit3-2.11.jar (12 kB at 104 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit47/2.11/surefire-junit47-2.11.jar (46 kB at 399 kB/s)
 
 -------------------------------------------------------
  T E S T S
 -------------------------------------------------------
 Concurrency config is parallel='none', perCoreThreadCount=true, threadCount=2, useUnlimitedThreads=false
 Running com.kineticdata.bridgehub.adapter.generic.rest.GenericRestTest_JSON
-2026-07-29 22:39:41,490 TRACE [main                  ] - Searching Records
-2026-07-29 22:39:41,494 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:41,494 TRACE [main                  ] -   Query: 
-2026-07-29 22:39:41,501 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:41,997 DEBUG [main                  ] - Recieved response from "/licenses?" in 491ms.
-2026-07-29 22:39:41,997 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,080 TRACE [main                  ] - Searching Records
-2026-07-29 22:39:42,080 TRACE [main                  ] -   Structure: NonexistantStructure
-2026-07-29 22:39:42,080 TRACE [main                  ] -   Query: 
-2026-07-29 22:39:42,080 TRACE [main                  ] -   Fields: null
-2026-07-29 22:39:42,087 DEBUG [main                  ] - Recieved response from "NonexistantStructure?" in 6ms.
-2026-07-29 22:39:42,087 TRACE [main                  ] - Request response code: 404
-2026-07-29 22:39:42,092 TRACE [main                  ] - Retrieving Generic Rest Record
-2026-07-29 22:39:42,092 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,092 TRACE [main                  ] -   Query: /1:$.address
-2026-07-29 22:39:42,092 TRACE [main                  ] -   Fields: city,zipcode
-2026-07-29 22:39:42,097 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 4ms.
-2026-07-29 22:39:42,097 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,128 TRACE [main                  ] - Retrieving Generic Rest Record
-2026-07-29 22:39:42,128 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,128 TRACE [main                  ] -   Query: /<%=parameter["Id"]%>
-2026-07-29 22:39:42,128 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,133 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 5ms.
-2026-07-29 22:39:42,133 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,137 TRACE [main                  ] - Counting records
-2026-07-29 22:39:42,137 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,137 TRACE [main                  ] -   Query: id=none
-2026-07-29 22:39:42,142 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 4ms.
-2026-07-29 22:39:42,142 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,146 TRACE [main                  ] - Counting records
-2026-07-29 22:39:42,146 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,146 TRACE [main                  ] -   Query: /1
-2026-07-29 22:39:42,150 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 4ms.
-2026-07-29 22:39:42,150 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,153 TRACE [main                  ] - Retrieving Generic Rest Record
-2026-07-29 22:39:42,154 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,154 TRACE [main                  ] -   Query: id=none
-2026-07-29 22:39:42,154 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,159 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 5ms.
-2026-07-29 22:39:42,160 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,163 TRACE [main                  ] - Retrieving Generic Rest Record
-2026-07-29 22:39:42,163 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,163 TRACE [main                  ] -   Query: /1
-2026-07-29 22:39:42,163 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,167 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 4ms.
-2026-07-29 22:39:42,167 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,170 TRACE [main                  ] - Retrieving Generic Rest Record
-2026-07-29 22:39:42,170 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,170 TRACE [main                  ] -   Query: 
-2026-07-29 22:39:42,171 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,174 DEBUG [main                  ] - Recieved response from "/licenses?" in 3ms.
-2026-07-29 22:39:42,175 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,178 TRACE [main                  ] - Searching Records
-2026-07-29 22:39:42,178 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,178 TRACE [main                  ] -   Query: id=none
-2026-07-29 22:39:42,178 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,182 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 4ms.
-2026-07-29 22:39:42,182 TRACE [main                  ] - Request response code: 200
-2026-07-29 22:39:42,187 TRACE [main                  ] - Searching Records
-2026-07-29 22:39:42,187 TRACE [main                  ] -   Structure: /licenses
-2026-07-29 22:39:42,187 TRACE [main                  ] -   Query: 
-2026-07-29 22:39:42,187 TRACE [main                  ] -   Fields: id,licenseNumber
-2026-07-29 22:39:42,191 DEBUG [main                  ] - Recieved response from "/licenses?" in 3ms.
-2026-07-29 22:39:42,191 TRACE [main                  ] - Request response code: 200
-Tests run: 16, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 1.505 sec
+2026-07-30 00:43:52,563 TRACE [main                  ] - Retrieving Generic Rest Record
+2026-07-30 00:43:52,568 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:52,568 TRACE [main                  ] -   Query: /<%=parameter["Id"]%>
+2026-07-30 00:43:52,579 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,752 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 1168ms.
+2026-07-30 00:43:53,752 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,823 TRACE [main                  ] - Searching Records
+2026-07-30 00:43:53,823 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,823 TRACE [main                  ] -   Query: 
+2026-07-30 00:43:53,823 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,829 DEBUG [main                  ] - Recieved response from "/licenses?" in 6ms.
+2026-07-30 00:43:53,829 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,841 TRACE [main                  ] - Searching Records
+2026-07-30 00:43:53,841 TRACE [main                  ] -   Structure: NonexistantStructure
+2026-07-30 00:43:53,841 TRACE [main                  ] -   Query: 
+2026-07-30 00:43:53,842 TRACE [main                  ] -   Fields: null
+2026-07-30 00:43:53,848 DEBUG [main                  ] - Recieved response from "NonexistantStructure?" in 6ms.
+2026-07-30 00:43:53,848 TRACE [main                  ] - Request response code: 404
+2026-07-30 00:43:53,852 TRACE [main                  ] - Retrieving Generic Rest Record
+2026-07-30 00:43:53,852 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,852 TRACE [main                  ] -   Query: /1:$.address
+2026-07-30 00:43:53,852 TRACE [main                  ] -   Fields: city,zipcode
+2026-07-30 00:43:53,856 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 4ms.
+2026-07-30 00:43:53,856 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,884 TRACE [main                  ] - Counting records
+2026-07-30 00:43:53,884 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,884 TRACE [main                  ] -   Query: id=none
+2026-07-30 00:43:53,892 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 7ms.
+2026-07-30 00:43:53,893 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,897 TRACE [main                  ] - Counting records
+2026-07-30 00:43:53,897 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,897 TRACE [main                  ] -   Query: /1
+2026-07-30 00:43:53,902 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 5ms.
+2026-07-30 00:43:53,902 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,905 TRACE [main                  ] - Retrieving Generic Rest Record
+2026-07-30 00:43:53,905 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,905 TRACE [main                  ] -   Query: id=none
+2026-07-30 00:43:53,905 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,917 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 11ms.
+2026-07-30 00:43:53,917 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,920 TRACE [main                  ] - Retrieving Generic Rest Record
+2026-07-30 00:43:53,920 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,920 TRACE [main                  ] -   Query: /1
+2026-07-30 00:43:53,920 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,924 DEBUG [main                  ] - Recieved response from "/licenses/1?" in 3ms.
+2026-07-30 00:43:53,924 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,927 TRACE [main                  ] - Retrieving Generic Rest Record
+2026-07-30 00:43:53,927 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,927 TRACE [main                  ] -   Query: 
+2026-07-30 00:43:53,927 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,930 DEBUG [main                  ] - Recieved response from "/licenses?" in 3ms.
+2026-07-30 00:43:53,930 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,937 TRACE [main                  ] - Searching Records
+2026-07-30 00:43:53,937 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,937 TRACE [main                  ] -   Query: id=none
+2026-07-30 00:43:53,937 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,941 DEBUG [main                  ] - Recieved response from "/licenses?id=none" in 3ms.
+2026-07-30 00:43:53,941 TRACE [main                  ] - Request response code: 200
+2026-07-30 00:43:53,943 TRACE [main                  ] - Searching Records
+2026-07-30 00:43:53,943 TRACE [main                  ] -   Structure: /licenses
+2026-07-30 00:43:53,943 TRACE [main                  ] -   Query: 
+2026-07-30 00:43:53,943 TRACE [main                  ] -   Fields: id,licenseNumber
+2026-07-30 00:43:53,948 DEBUG [main                  ] - Recieved response from "/licenses?" in 4ms.
+2026-07-30 00:43:53,948 TRACE [main                  ] - Request response code: 200
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 2.621 sec
 
 Results :
 
@@ -168,6 +168,6 @@ Tests run: 16, Failures: 0, Errors: 0, Skipped: 5
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  8.381 s
-[INFO] Finished at: 2026-07-29T22:39:42Z
+[INFO] Total time:  9.318 s
+[INFO] Finished at: 2026-07-30T00:43:54Z
 [INFO] ------------------------------------------------------------------------
