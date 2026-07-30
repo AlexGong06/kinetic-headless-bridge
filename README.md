@@ -87,6 +87,122 @@ this service  (Node + TypeScript)                                    ← this re
 a portal whose only interface is a web page
 ```
 
+## One request, end to end
+
+The diagram above, as an actual exchange. Nothing below is mocked — it is a real run, captured.
+
+**1. Start the service.**
+
+```bash
+npm start
+```
+
+```
+kinetic-headless-bridge listening on http://0.0.0.0:3000
+  structure:   /licenses
+  diagnostics: /diagnostics
+  source:      browser -> file://.../fixtures/state-portal/verify-search.html
+               (headless, timeout 15000ms, ttl 5000ms)
+  from inside a Docker container, reach it at http://host.docker.internal:3000
+```
+
+No browser has launched yet. Chromium starts on the first request that needs data, not at boot.
+
+**2. The request.** This is byte-for-byte what Kinetic's generic REST bridge adapter sends when a
+form asks the bridge for records — `GET`, Basic auth, JSON, and a trailing `?` the adapter appends
+unconditionally even when the qualification is empty:
+
+```http
+GET /licenses? HTTP/1.1
+Host: localhost:3000
+Authorization: Basic a2luZXRpYzpicmlkZ2UtZGVtbw==
+Content-Type: application/json
+Accept: application/json
+```
+
+That header decodes to `kinetic:bridge-demo` — the credentials from
+`bridge-config-json.yml`. Reproduce it yourself with:
+
+```bash
+curl -u kinetic:bridge-demo "http://localhost:3000/licenses?"
+```
+
+**3. What that one request causes.** Arrival of the GET is the entire trigger. There is no
+scheduler, no queue, no long-running bot:
+
+```
+authenticate  ->  route  ->  launch Chromium  ->  navigate to the portal
+              ->  wait for the results grid  ->  read the DOM
+              ->  parse rows  ->  validate against the schema  ->  respond
+```
+
+**4. The response.**
+
+```http
+HTTP/1.1 200 OK
+content-type: application/json; charset=utf-8
+content-length: 2656
+```
+
+```json
+[
+  {
+    "id": 1,
+    "licenseNumber": "0987654",
+    "name": "Graham & Sons Electrical, Inc.",
+    "classification": "C-10 Electrical",
+    "status": "ACTIVE",
+    "address": {
+      "street": "1420 Kulas Light",
+      "city": "Gwenborough",
+      "state": "KN",
+      "zipcode": "92998-3874"
+    },
+    "issued": "1998-04-12",
+    "expires": "2027-04-30"
+  }
+]
+```
+
+Ten records, one shown. `address` is nested because Kinetic's JSON-root accessor reads it that
+way — `retrieve()` with a qualification of `/1:$.address` and fields `city,zipcode` pulls two
+values out of that object. On the page, those four address fields are a single `<td>` split by
+`<br>`.
+
+**5. What it cost, from the service's own audit log.**
+
+```
+200  /licenses  records=10  origin=browser  sourceMs=907  totalMs=910
+```
+
+**907 of 910 milliseconds was the browser.** The HTTP layer is a rounding error. That single line
+is the architectural claim as a measurement: the browser *is* the request, not a background job
+that happens to be running nearby.
+
+A second identical request within `EXTRACT_TTL_MS` reports `origin=browser-cache, sourceMs=0`.
+
+## Three contexts, and they are not the same thing
+
+Easy to conflate, so stated plainly:
+
+| | Driven by | Kinetic code? | Docker/Java? | Servers | Portal page |
+|---|---|---|---|---|---|
+| `npm run conformance` | **Kinetic's** JUnit suite → **their** unmodified adapter | **yes** | **yes** | 1 | always `verify-search.html` |
+| `npm test` | Node's `fetch()` | **no** | **no** | **13**, one per scenario | a different fixture per case |
+| `curl` (above) | you | no | no | 1 | whichever `PORTAL_URL` is set |
+
+Two consequences worth internalizing:
+
+- **`npm test` never touches Kinetic's adapter.** It spawns its own service processes and drives
+  them over plain HTTP to check *this* service's behavior when a portal breaks. It proves the
+  operational thesis, not the integration.
+- **`npm run conformance` never varies the page.** All sixteen of Kinetic's tests read the same
+  `verify-search.html`; what changes between them is the *query* — structure, qualification,
+  fields. The five broken fixtures exist only for `npm test`.
+
+Which is why they are separate commands with separate verdicts. One green light should mean exactly
+one thing.
+
 ## What is and isn't unmodified
 
 Stated precisely, because it matters and an engineer will check:
